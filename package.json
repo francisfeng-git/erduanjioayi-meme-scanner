@@ -1,0 +1,20 @@
+{
+  "name": "meme-coin-scanner",
+  "version": "1.0.0",
+  "description": "Multi-chain meme coin intelligent scanner with 7-dimension scoring, real-time triggers, and dual-source search (GMGN + XXYY)",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "scan": "node dist/index.js",
+    "search": "node dist/index.js --search",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": ["meme", "crypto", "scanner", "solana", "ethereum", "bsc", "base", "gmgn", "xxyy"],
+  "author": "Francis Feng",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "typescript": "^6.0.3"
+  }
+}
